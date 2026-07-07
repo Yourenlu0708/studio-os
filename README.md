@@ -1,8 +1,7 @@
-# Studio OS / RenWing OS — 發行檔
+# Studio OS — 影像接案整合工作站
 
-影像接案整合工作站(macOS · Apple 晶片)的官方發行處。
+macOS(Apple 晶片)桌面軟體的官方發行處。
 
-- 安裝檔在右側 **Releases** 下載最新版 DMG。
+- 到右側 **Releases** 下載最新版 DMG 安裝。
+- 精簡版免費試用;完整版需啟用碼解鎖全部模組。
 - 本 repo 僅存放發行檔,不含原始碼。
-
-© Yourenlu
